@@ -1,1 +1,1 @@
-Welcome to the team-c1 wiki!
+* [코드 규칙](https://github.com/boostcamp3-iOS/team-c1/wiki/코드-규칙)
