@@ -118,6 +118,7 @@ class AlgorithmManager {
 
 여기서 `algorithm`은 `AlgorithmManager`의 프로퍼티가 아니다. 대신 `recommendProduct(_:)` 메서드의 인수로 주입된다. `AlgorithmManager`는 `algorithm`에 대한 제어권을 잃어버렸지만 대신 메서드 의존성 주입 유형은 유연성을 제공한다. 그리고 `algorithm`에 대한 참조를 보유하지 않으므로 복잡성을 줄일 수 있다.
 
+&nbsp;
 
 ---
 
