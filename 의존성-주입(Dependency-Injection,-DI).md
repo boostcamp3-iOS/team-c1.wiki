@@ -126,5 +126,7 @@ class AlgorithmManager {
 &nbsp;
 
 [Wikipedia](https://en.wikipedia.org/wiki/Dependency_injection)
+
 [Nuts and Bolts of Dependency Injection in Swift](https://cocoacasts.com/nuts-and-bolts-of-dependency-injection-in-swift)
+
 [Dependency Injection in Swift ](https://www.notion.so/ee58a1a2597f48c982897e6036a68bfb)
