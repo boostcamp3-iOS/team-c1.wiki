@@ -49,7 +49,7 @@ algorithmManager.algorithm = Algorithm()
 * 테스트 편의성 증가: 의존성 주입을 통해 객체의 의존성을 모의 객체로 대체할 수 있으므로 동작을 분리하고 Unit Test를 보다 쉽고 덜 복잡하게 할 수 있다. 
 
 ``` default
-class MockAlgorithm: Algorithm { ... }
+class MockAlgorithm: AlgorithmType { ... }
 ```
 ``` default
 let algorithmManager = AlgorithmManager()
