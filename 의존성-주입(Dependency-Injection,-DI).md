@@ -25,7 +25,7 @@
 
 ``` default
 class AlgorithmManager {
-    var algorithm: Algorithm? = Algorithm() 
+    var algorithm: AlgorithmType? = Algorithm() 
 }
 ```
 여기서 `algorithm` 은 인스턴스화를 사용하여 생성되었다. 이외에도 이니셜라이저, lazy 프로퍼티 등으로 생성될 수 있다. 요점은 의존성 주입을 사용하지 않을 경우 `AlgorithmManager` 클래스가 `algorithm`의 인스턴스 생성을 담당한다.
@@ -72,9 +72,9 @@ algorithmManager.algorithm = MockAlgorithm()
 
 ``` default
 class AlgorithmManager {
-    private let algorithm: Algorithm
+    private let algorithm: AlgorithmType
     
-    init(algorithm: Algorithm) {
+    init(algorithm: AlgorithmType) {
         self.algorithm = algorithm
     }
 }
@@ -94,7 +94,7 @@ let algorithmManager = AlgorithmManager(algorithm: algorithm)
 
 ``` default
 class AlgorithmManager {
-    var algorithm: Algorithm?
+    var algorithm: AlgorithmType?
 }
 ```
 ``` default
@@ -112,7 +112,7 @@ algorithmManager.algorithm = Algorithm()
 
 ``` default
 class AlgorithmManager {
-    func recommendProduct(_ algorithm: Algorithm) { ... }
+    func recommendProduct(_ algorithm: AlgorithmType) { ... }
 }
 ```
 
